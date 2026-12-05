@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/bills", label: "Bills", icon: "≡" },
   { href: "/sectors", label: "Sectors", icon: "◫" },
   { href: "/vendors", label: "Vendors", icon: "☺" },
+  { href: "/reports", label: "Reports", icon: "↗" },
 ];
 
 function isActive(pathname: string, href: string) {
